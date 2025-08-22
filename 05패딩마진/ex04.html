@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        * {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%; /* 사진 사이즈 고정 */
+            height: auto; /* 높이 자동 조절 */
+        }
+
+        .gnb > ul {
+            text-align: center;
+            background-color: black;
+        }
+
+        .gnb > ul > li {display: inline-block; background-color: black;}
+
+        .gnb > ul > li > a {
+            display: block;
+            width: 70px;
+            height: 50px;
+            line-height: 50px;
+            text-decoration: none;
+            color: white;
+            text-align: center;
+            box-sizing: border-box; /* 호버 생성시 추가 공간 생성 X */
+        }
+
+        .gnb > ul > li > a:hover {
+            border-bottom: 3px solid white;
+        }
+
+
+        .wrap {
+            width: 1000px;
+            margin: 0 auto;
+        }
+
+        .wrap > .content {
+            border: 1px solid #777;
+            padding: 50px;
+            text-align: center;
+        }
+
+
+    </style>
+
+
+</head>
+
+
+
+<body>
+    
+    <header>
+
+        <nav class="gnb">
+            <ul>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+        
+    <article>
+        <img src="coupang.jpg" alt="이미지">
+    </article>
+
+    <section style="margin-top: 50px;">
+        
+        <div class="wrap"> <!-- 가운데 컨텐츠 상자 -->
+            <h3>오늘의 발견</h3>
+            <div class="content">
+                이 컨텐츠는 ... 패딩을 포함한 너비가 1000px으로 만들어주세요
+            </div>
+        </div>    
+
+    </section>
+
+</body>
+</html>

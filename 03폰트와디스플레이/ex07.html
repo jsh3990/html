@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        * {
+            padding: 0; /* 여백 지우기 */
+            margin: 0; /* 여백 지우기 */
+            list-style: none;
+        }
+        
+        #header > .box {
+                text-align: center;
+                background-color: black;
+        }
+
+        #header > .box > img {
+            display: inline-block;
+            background-color: black;
+        }
+
+        #header > .nav {
+            text-align: center;
+        }
+
+        #header .gnb > li {display: inline-block;}
+
+        #header .gnb {
+            background-color: rgb(0, 0, 0); 
+        }
+        
+        #header .gnb > li > a {
+            display: block;
+            background-color: black;
+            width: 100px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;  
+            text-decoration: none;
+            color: white;
+
+        }
+
+        #header .gnb > li > a:hover {background-color: red;}
+
+        
+    </style>
+
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="box">
+            <img src="img/css3.png" alt="이미지">
+        </div>
+
+        <div class="nav">
+            <ul class="gnb">
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+            </ul>
+        </div>
+    </header>
+
+</body>
+</html>

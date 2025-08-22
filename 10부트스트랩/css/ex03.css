@@ -1,0 +1,167 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul, li {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ======================= */
+
+.form-control {
+    border-radius: 0;
+}
+
+.form-control:focus {
+    border-color: #ccc;
+    box-shadow: none;
+}
+
+.btn {
+    border-radius: 0;
+}
+
+/* 1. 동일한 선택을 이용해서 디자인 덮음() */
+/* 
+    .navbar-brand {
+    padding: 10px 20px;
+} 
+*/
+
+/* 2. 사용자 정의 클래스를 만들어서 추가 */
+.my-navbar {
+    padding: 10px 20px;
+}
+
+.navbar {
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+.navbar-inverse {
+    background-color: #263238;
+    border-color: #263238;
+}
+
+/* 호버 */
+.navbar-inverse .navbar-nav > li > a:hover {
+    background-color: #304047;
+    color: #fff;
+}
+
+/* 캐러셀 디자인 */
+.carousel-control.right, /* . 앞에 붙이면 같이 가지고 있는 거 띄어쓰면 자식으로*/
+.carousel-control.left {
+    background-image: none;
+}
+
+/* 블로그 컨텐츠 */
+.blog-style {
+    margin-bottom: 20px;
+}
+.blog-inner {
+    border: 1px solid #e3e3e3;
+    position: relative;
+}
+
+.blog-content {
+    padding: 10px;
+}
+
+.blog-content > p {
+    font-weight: 700;
+    font-size: 13px;
+    height: 100px;
+}
+
+.blog-price {
+    overflow: hidden;
+}
+
+.blog-price > ul {
+    float: left;
+    overflow: hidden;
+}
+
+.blog-price > ul > li {
+    float: left;
+}
+
+.blog-price > ul > li > i {
+    font-size: 12px;
+    color: yellow;
+}
+
+.blog-price > strong {
+    float: right;
+    font-size: 12px;
+}
+
+.blog-hover{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0, 0.7);
+    padding: 10px;
+    opacity: 0; /* 투명도 */
+}
+
+.blog-hover > a {
+    color: #fff;
+    font-weight: 900;
+}
+
+/* inner에 마우스 닿으면 hover에 디자인 */
+.blog-inner:hover > .blog-hover {
+    opacity: 1;
+}
+
+/* 블로그 스타일 5칸으로 변경 */
+@media(min-width: 1200px) {
+    .blog-style.col-lg-2 {
+        width: 20%;
+    }
+}
+
+
+/* 상품디자인 */
+
+.prod-content{
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.prod-content > .left {
+    float: left;
+}
+
+.prod-content > .right {
+    float: right;
+}
+
+.prod-hover {
+    overflow: hidden;
+    opacity: 0;
+    margin-top: -30px;
+    transition: all 0.3s ease-in-out;
+}
+
+.prod-hover > li {
+    float: left;
+}
+
+.prod-hover > li > img {
+    width: 50px;
+}
+
+.prod-wrap:hover > .prod-hover {
+    opacity: 1;
+}

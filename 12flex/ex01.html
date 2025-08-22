@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box {
+            background-color: yellow;
+            padding: 10px;
+        }
+
+        .box .item {
+            background-color: green;
+            width: 50px;
+            height: 50px;
+            margin: 10px;
+        }
+
+        .container  {
+            display: inline-flex; /* 컨테이너 박스의 배치 유형 / inline-flex 가로배치, flex 세로 배치 */
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <h3>flex vs inline-flex</h3>
+
+    <div class="container box">
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+    </div>
+    <div class="container box">
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+    </div>
+
+
+    <hr>
+
+
+    <style>
+        .container2 {
+            display: flex;
+            flex-direction: row; /* row-기본값 */
+        }
+
+    </style>
+
+
+    <h3>flex direction (아이템의 주축 설정)</h3>
+    <div class="container2 box">
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+    </div>
+    
+
+    <hr>
+
+    <style>
+        .container3 {
+            display: flex;
+
+            /* flex-wrap: wrap; */ /* 기본값 nowrap */
+            flex-flow: row-reverse wrap; /* 다이렉션과 랩을 한 번에 적는 속성 */
+        }
+    </style>
+    
+
+    <h3>flex wrap (줄바꿈 여부)</h3>
+    <div class="container3 box">
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+    </div>
+    
+
+
+
+</body>
+</html>

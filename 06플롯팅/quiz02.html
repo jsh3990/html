@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+        
+        .box1 {
+            width: 800px;
+            border: 1px solid #777;
+            margin: 0 auto;
+            overflow: hidden;
+            padding: 5px;
+        }
+
+        .box2 {
+            /* border: 1px solid #777; */
+            float: left;
+            width: 25%;
+            box-sizing: border-box;
+            padding: 5px;         
+        }
+
+        .box3{
+            border: 1px solid #777;
+        }
+
+        .box3 > img 
+        {
+            width: 100%;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h3 style="text-align: center;">힌트: 중첩된 박스 포함해 총3개</h3>
+    <div class="box1"> <!-- 바깥 상자 -->
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지" >
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지" >
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+        <div class="box2"> <!-- float -->
+           <div class="box3"> <!-- 사진 -->
+                <img src="css3.png" alt="이미지">
+                <p>모든 패딩 5px</p>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box1 {
+            border: 1px solid #777;
+            width: 800px;
+            overflow: hidden; 
+        }
+
+        .item1{
+            float: left;
+            width: 33.3333%;
+            box-sizing: border-box;
+        }
+
+        .wrap{ 
+            width: 50%;
+            border: 1px solid #777;
+            overflow: hidden;
+        }
+
+        .left{
+            float: left;
+            width: 45%;
+            border: 1px solid #777;
+        }
+
+        .right{
+            float: right;
+            width: 45%;
+            border: 1px solid #777;
+        }
+    </style>
+    
+</head>
+<body>
+    
+    <h3>1. 너비는 800px에 3칸을 배치해보세요</h3>
+    <div class="box1">
+        <div class="item1">3칸배치</div>
+        <div class="item1">3칸배치</div>
+        <div class="item1">3칸배치</div>
+    </div>
+
+    <h3>2. 너비 50%에 두 상자를 양쪽으로 각각 배치해보세요</h3>
+    <div class="wrap"></div>
+        <div class="left">너비 45%</div>
+        <div class="right">너비 45%</div>
+    </div>
+
+</body>
+</html>

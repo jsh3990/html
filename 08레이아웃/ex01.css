@@ -1,0 +1,155 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul, li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* header */
+header {
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: #fff;
+    width: 100%;
+}
+
+header > h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 40px;
+    width: 100%;
+}
+
+.sns {
+    position: absolute;
+    left: 20px;color: #000;
+    top: 0px;
+    overflow: hidden;
+}
+
+.sns > li {
+    float: left;
+    width: 32px;
+    height: 32px;
+    text-indent: -9999px;
+    background-image: url('images/social.png');
+    background-repeat: no-repeat;
+}
+
+/* li 태그의 (n)번째 자식, 각 li 태그에 따로따로 설정을 주기 위해  */
+.sns > li:nth-child(2) {
+    background-position: -32px 0;
+}
+
+.sns > li:nth-child(3) {
+    background-position: -64px 0;
+}
+
+.sns > li:nth-child(4) {
+    background-position: -96px 0;
+}
+
+.login {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    overflow: hidden;
+}
+
+.login > li {
+    float: left;
+    margin-left: 20px;
+}
+
+.login > li > a{
+    padding-left: 30px;
+    color: #000;
+    font-size: 13px;
+}
+
+.menu {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.menu > ul > li {
+    display: inline-block;
+}
+
+.menu > ul > li > a {
+    display: block;
+    padding: 30px 20px;
+    color: #555;
+}
+
+/* article */
+#article{
+    border-top: 3px solid red;
+    height: 500px;
+    background-image: url('images/main.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 190px;
+}
+
+#article > h3 {
+    font-size: 50px;
+    color: #fff;
+    text-align: center;
+    margin-top: 70px;
+}
+
+#article > p {
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* section */
+#section > h3 {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    border-bottom: 3px dashed #e3e3e3;
+}
+
+#section > .box{
+    width: 960px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+#section > .box > .inner {
+    float: left;
+    width: 33.3333%;
+    text-align: center;
+}
+
+#section > .box > .inner > p {
+    color: #979797;
+}
+
+/* footer */
+#footer {
+    overflow: hidden;
+    border: 1px solid #e3e3e3;
+    padding: 10px;
+    margin-top: 50px;
+}
+
+#footer > .left {
+    float: left;
+}
+
+#footer > .right {
+    float: right;
+}

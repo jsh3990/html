@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body { 
+            background-image: url(images/bg.png);
+        }
+
+        ul, li {
+            list-style: none;
+        }
+
+        .logo {
+            text-align: center;
+            margin: 10px;
+        }
+
+        .menu {
+            background-color: #000 ;
+            text-align: center;
+            width: 100%;
+        }
+
+        .menu > ul > li {
+            display: inline-block;
+            padding: 20px;
+        }
+        
+        .menu > ul > li > a {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 20px;
+            font-weight: 800;
+        }
+
+        .menu > ul > li:hover {
+            background-color: gray;
+        }
+
+        .top {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            position: fixed;
+            top: 50px;
+            right: 50px;
+            font-size: 15px;
+            text-align: center;
+            line-height: 50px;
+        }
+
+        .submenu {
+            background-color: #fff;
+        }
+
+        .submenu> ul {
+            overflow: hidden;
+            margin: 0 auto;
+            width: 960px;
+
+        }
+
+        .submenu > ul > li {
+   
+            text-align: center;
+            float: left;
+            width: 25%;
+            margin: 0;
+            padding: 30px;
+            box-sizing: border-box;
+
+        }
+
+        .stic {
+            position: sticky;
+            text-align: center;
+            background-color: #fff;
+            z-index: 10;
+            top: 0;
+        }
+
+        .stic > li {
+            display: inline-block;
+            padding: 10px;
+        }
+
+        .content {
+            text-align: center;
+        }
+
+        .side {
+            position: relative;
+        }
+
+        .left img, .right img {
+            display: block;
+        }
+
+        .left {
+            position: absolute;
+            left: 100px;
+            top: 30px;
+            margin-bottom: 10px;
+        }
+
+        .right {
+            position: absolute;
+            right: 100px;
+            top: 30px;
+        }
+
+
+
+    </style>
+
+
+
+</head>
+<body>
+    <header id="header">
+        <div class="logo">
+            <img src="images/logo.jpg" alt="로고">
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+            </ul>
+        </nav>
+        <div class="top"><a href="#">TOP</a></div>
+    </header>
+
+    <article class="submenu">
+        <ul>
+            <li>
+                <img src="images/item01.png" alt="사진1">
+                <p>iPhone</p>
+            </li>
+                
+            <li>
+                <img src="images/item02.png" alt="사진2">
+                <p>iPod</p>
+            </li>
+                
+            <li>
+                <img src="images/item03.png" alt="사진3">
+                <p>iPad</p>
+            </li>
+                
+            <li>
+                <img src="images/item04.png" alt="사진4">
+                <p>iMac</p>
+            </li>
+                
+            </ul>
+    </article>
+
+
+    <ul class="stic">
+        <li>아이콘</li>
+        <li>아이콘</li>
+        <li>아이콘</li>
+        <li>이거는 스티키</li>
+    </ul>
+
+    <section class="side">
+        <div class="content">
+            <img src="images/ipad.jpg" alt="">
+        </div>
+         <div class="left">
+            <img src="images/side01.png" alt="">
+            <img src="images/side02.png" alt="">
+        </div>
+        <div class="right">
+            <img src="images/side03.png" alt="">
+            <img src="images/side04.png" alt="">
+        </div>
+        
+    </section>
+
+</body>
+</html>
